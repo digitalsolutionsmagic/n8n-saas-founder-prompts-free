@@ -32,3 +32,7 @@ Requires n8n (Cloud or self-hosted) and your own Anthropic or OpenAI-compatible 
 ## License
 
 The three free prompts in this repository are MIT-licensed (see LICENSE). The paid pack is licensed separately. Not affiliated with n8n, Anthropic, OpenAI or Slack.
+
+## Partners
+
+Want to earn 50% ($17 USDC) on each sale of the paid pack? See [PARTNERS.md](PARTNERS.md).
